@@ -1,0 +1,15 @@
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+h2 {
+    text-align: center;
+    color: orange;
+}
+
+div {
+    margin: 2rem;
+    padding: 1rem;
+    background-color: lightgray;
+}

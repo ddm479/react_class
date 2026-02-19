@@ -1,0 +1,45 @@
+.total {
+    margin-left: 8;
+    width: 100vw;
+    /* 뷰포트 가로길이의 몇 % 의미, 여기선 뷰포트 가로길이의 100퍼를 의미
+    뷰포트란 해당 웹페이지를 실행하고 있는 기기의 화면크기를 말한다.*/
+    height: 100vh;
+    /*뷰포트 세로길이의 몇 %를 의미, 여기선 뷰포트 세로길이의 100퍼를 의미*/
+    display: flex;
+    flex-direction: column;
+
+}
+.website_name{
+    padding-left: 1rem;
+    /* 왼쪽 패딩 1rem */
+    background-color: blueviolet;
+    /* 배경 색 보라색으로 */
+    color: white; 
+    /* 글자 색 흰색으로 */
+    
+}
+.content_container{
+    display: flex;
+    justify-content: flex-start;
+    
+}
+.div_image {
+    width: 35%;
+}
+.img {
+    object-fit: fill;
+}
+.title {
+    color: #FFF978;
+    display: inline;
+}
+.year {
+    display: inline;
+    padding-left: 1rem;
+    /* 좌측 패딩 1rem*/
+    
+}
+
+.bottom {
+    background-color: white;
+}

@@ -1,0 +1,58 @@
+.wrapper {
+    margin: 2rem;
+    /* 카드 여백크기 */
+    display: grid;
+    /* 각 그리드 아이템들을 그리드 형태로 배치 */
+    gap: 1rem;
+    grid-template-rows: 1fr;
+    /* 그리드 아이템을 동일크기로 행으로 배치 */
+    justify-content: center;
+    /* 아이템을 중앙정렬 */
+}
+
+.card {
+    box-shadow: 0 0 10px 5px gray;
+    /* 3차원 박스효과 */
+    border-radius: 10px;
+    /* 카드모서리를 둥글게 만들어줌 */
+    min-width: 18rem;
+    /* 카드의 최소크기 */
+    display: flex;
+    /* 아이템들을 flex형태로 배치 */
+}
+
+.cardimg {
+    width: 12rem;
+    /* 제품이미지의 가로폭 설정 */
+    height: 15rem;
+    /* 제품이미지의 세로폭 설정 */
+    object-fit: cover;
+    /* 이미지를 가로세로에 맞게 채움 */
+    padding: 20px;
+}
+
+cardbody {
+    margin: 1rem;
+}
+
+.cardtime {
+    font-size: 1.4rem;
+    color: yellow;
+    margin-top: 0.6rem;
+    /* 글씨 테두리에 그림자 효과를 설정 */
+    text-shadow: 2px 2px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+}
+
+.cardtitle {
+    line-height: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.carddescription {
+    line-height: 1.2rem;
+}
+
+.carprice {
+    font-size: 1.4rem;
+    margin-top: 0.6rem;
+}

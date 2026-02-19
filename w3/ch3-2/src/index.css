@@ -1,0 +1,8 @@
+* {
+  margin: 0;
+  /* 메뉴바를 상단, 좌우측 모두 붙이기 (마진없애기) */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  /* 폰트체 설정 */
+}

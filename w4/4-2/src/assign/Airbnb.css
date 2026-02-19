@@ -1,0 +1,56 @@
+/*CSS 파일에서는 // 주석안되는듯 
+CSS를 파일로 분리하면 약간 코드가 변경이되는데
+선택자에 대한 각각의 CSS객체 형태로 관리하는듯
+그리고 속성은 예시로 원래 backgroundColor가 있다면 background-color로 바뀌는 듯
+대문자 앞에서 - 추가하고 대문자를 소문자로 변경
+값은 ""쓰지 않고 ;로 마무리(구분) 
+예시
+.wrapper {
+    flex-direction: row;
+}
+.image {
+    border-radius: 25;
+}
+
+파일로 분리하지 않고 직접 사용할 때에는 css객체를 생성하고
+그 객체의 속성값으로 선택자를 사용하여 분리하는 듯 그리고
+각각의 선택자의 값으로 css객체를 갖는다.
+속성은 중간에 대문자를 쓰며 그 속성의 값은 ""를 사용하며 ,로 마무리(구분) 
+그리고 적용할 때에는 태그에 style={styles.image} 이런식으로 적용
+
+예시
+const styles = {
+    wrapper: {
+        flexDirection: "row",
+    },
+    image: {
+        borderRadius: 25,
+    },
+}*/
+
+
+
+.div_image {
+    flex-grow: 1; /* 컨테이너 속 아이템 비율을 1대1로*/
+}
+
+.total {
+    margin-left: 8;
+    width: 100vw; 
+    /* 뷰포트 가로길이의 몇 % 의미, 여기선 뷰포트 가로길이의 100퍼를 의미
+    뷰포트란 해당 웹페이지를 실행하고 있는 기기의 화면크기를 말한다.*/ 
+    height: 100vh;
+    /*뷰포트 세로길이의 몇 %를 의미, 여기선 뷰포트 세로길이의 100퍼를 의미*/
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+
+.bottom {
+    flex-grow: 1; /* 컨테이너 속 아이템 비율을 1대1로*/
+    color: white;
+    background-color: black;
+    padding-left: 1rem; /* 왼쪽패딩 */
+    font-weight: bold;
+}
